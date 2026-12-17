@@ -8,6 +8,7 @@ I have been taking computers apart since I was a kid messing with a cranky old i
 
 - 🦞 **[openclaw](https://github.com/openclaw/openclaw)** - I'm a maintainer.
 - 🏠 **[openclaw-ha-addon](https://github.com/ngutman/openclaw-ha-addon)** - Home Assistant add-on for OpenClaw.
+- 🖼️ **[home-frame](https://github.com/ngutman/home-frame)** - A Google Photos slideshow for Android frames. Tap the center to open a Home Assistant dashboard.
 - 🧰 **[zencli](https://github.com/ngutman/zencli)** - Zendesk in your terminal.
 - 🏋️ **[hevy-cli](https://github.com/ngutman/hevy-cli)** - CLI for the Hevy workout tracking API.
 - 🌊 **[async-json-streamer](https://github.com/singular-labs/async-json-streamer)** - Async JSON value streaming parser for `AsyncRead` sources.
