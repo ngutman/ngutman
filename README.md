@@ -15,6 +15,7 @@ I have been taking computers apart since I was a kid messing with a cranky old i
 - 🤖 **[agent-stuff](https://github.com/ngutman/agent-stuff)** - My experiments, notes, and tooling around agents.
 - ⚙️ **[configs](https://github.com/ngutman/configs)** - My dotfiles, shell setup, editor config, and local machine tooling.
 - 🔎 **[esq](https://github.com/ngutman/esq)** - Generic CLI for querying OpenSearch, Elasticsearch, and other ELK-compatible stacks.
+- 🥧 **[diskpulse](https://github.com/ngutman/diskpulse)** - A native macOS menu bar app that tracks APFS storage changes in real time, 100% locally.
 - 📶 **[signalbar](https://github.com/ngutman/signalbar)** - A macOS menu bar app that diagnoses which network layer is failing.
 - 🧭 **[tmux-agents-sidebar](https://github.com/ngutman/tmux-agents-sidebar)** - A tmux plugin for switching between wide multi-agent layouts and a compact sidebar view.
 - 🪟 **[Pi-Somfy](https://github.com/ngutman/Pi-Somfy)** - Control Somfy RTS shutters from a Raspberry Pi with cheap RF hardware.
